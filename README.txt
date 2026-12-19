@@ -1,4 +1,4 @@
-Raid Tools 1.4.0 - Ako/Defou1t (from Norrina-Hub by Norrina)
+Raid Tools 1.4.1 - Ako/Defou1t (based on Norrina-Hub by Norrina)
 (до 1.4.0 - Raid & Fish Tools; папка по-прежнему RaidFishTools)
 
 FISH TRACKER ПЕРЕЕХАЛ в Auction Income 1.10.0 (кнопка "Fish: On/Off" в его

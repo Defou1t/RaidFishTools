@@ -7,9 +7,9 @@ local api = require("api")
 -- so updates and settings carry over.
 local addon = {
     name = "Raid Tools",
-    author = "Ako/Defou1t (from Norrina-Hub by Norrina)",
+    author = "Ako/Defou1t",
     desc = "Raid auto-invite, roles, give lead.",
-    version = "1.4.0"
+    version = "1.4.1"
 }
 
 -- Kept at the Addon root, so replacing this folder never loses settings.
